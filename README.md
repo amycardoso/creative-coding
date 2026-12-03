@@ -23,6 +23,7 @@ sketches/
     ├── hunger-games/     # Reaping, Arena, Spark, Tribute, Four Notes
     ├── interstellar/     # Time Dilation, Endurance, Gargantua
     ├── nebulae/          # Eye of God, Pillars, Filaments, Shells
+    ├── nightfall/        # Fireflies, Star Trails
     ├── reflexoes/        # Pilha de Areia, Mitose, Cópia da Cópia, Queimada, Bolhas, Feira
     └── vice-city/        # Mirage, Interference, Night Drive, Fronds, Glitter, Dunes, Umbrellas
 ```
