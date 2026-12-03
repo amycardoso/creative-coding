@@ -44,6 +44,11 @@
       "slug": "vice-city",
       "title": "Vice City",
       "description": "Miami heat and neon in the colours of Vice City, printed as a fluorescent risograph. Seven systems: heat plumes that bend a sunset, wave sources interfering in the bay, a long exposure of traffic stopping at red lights, palm crowns growing at the golden angle by a pool, the sun's glitter on moving waves, dunes built by wind, and a beach crowd spacing itself out over one day. Each run is different; the gallery opens on the default seed and Regenerate draws a new one."
+    },
+    {
+      "slug": "nightfall",
+      "title": "Nightfall",
+      "description": "Night scenes printed as a risograph, each one drawn by a real phenomenon rather than by hand: fireflies whose blinking clocks pull each other into sync, and the sky turning around the pole during a long exposure. Each run is different; the gallery opens on the default seed and Regenerate draws a new one."
     }
   ],
   "sketches": [
@@ -1002,6 +1007,30 @@
       "media": "sketches/series/vice-city/umbrellas/umbrellas.mp4",
       "seed": 3,
       "tags": ["generative", "agents", "crowd", "spacing", "risograph", "vice-city"],
+      "tech": ["p5.js", "GLSL"]
+    },
+    {
+      "slug": "fireflies",
+      "title": "Fireflies",
+      "description": "Nightfall #1. A meadow at dusk. Every firefly flashes on its own clock and nudges it forward when a neighbour flashes nearby (pulse-coupled oscillators). The field starts twinkling at random; flashes begin to travel in waves until whole patches blink together.",
+      "date": "2026-12-03",
+      "category": "landscape",
+      "series": "nightfall",
+      "media": "sketches/series/nightfall/fireflies/fireflies.mp4",
+      "seed": 3,
+      "tags": ["generative", "synchronization", "oscillators", "fireflies", "risograph"],
+      "tech": ["p5.js", "GLSL"]
+    },
+    {
+      "slug": "star-trails",
+      "title": "Star Trails",
+      "description": "Nightfall #2. A long exposure above a ridge of pines. A thousand random stars, coloured by temperature, keep printing while the sky turns about the pole, so each draws an arc of the same angle around the same centre: the Earth's rotation recorded on paper.",
+      "date": "2026-12-03",
+      "category": "landscape",
+      "series": "nightfall",
+      "media": "sketches/series/nightfall/star-trails/star-trails.mp4",
+      "seed": 3,
+      "tags": ["generative", "astronomy", "long-exposure", "rotation", "risograph"],
       "tech": ["p5.js", "GLSL"]
     }
   ]
