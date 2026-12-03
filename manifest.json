@@ -1032,6 +1032,17 @@
       "seed": 3,
       "tags": ["generative", "astronomy", "long-exposure", "rotation", "risograph"],
       "tech": ["p5.js", "GLSL"]
+    },
+    {
+      "slug": "ten-skies",
+      "title": "Ten Skies",
+      "description": "One day, ten skies, none picked by hand. Each run draws a latitude and a date, and the colour of every strip comes from a Rayleigh and Mie scattering model of the atmosphere, looking from the zenith to the horizon toward the sun. The strips run 48 minutes apart, name themselves from the sun's height and read out their colour stops while the day slides through them. Printed as a four-ink risograph, with stars as bare paper. Inspired by \"Sky Gradient Palettes\" by Ercan (@ercankeskinx).",
+      "date": "2026-12-03",
+      "category": "landscape",
+      "media": "sketches/landscape/ten-skies/ten-skies.mp4",
+      "seed": 21,
+      "tags": ["generative", "simulation", "atmosphere", "scattering", "sky", "risograph"],
+      "tech": ["p5.js", "GLSL"]
     }
   ]
 }
